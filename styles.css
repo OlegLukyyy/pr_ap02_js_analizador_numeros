@@ -1,0 +1,9 @@
+.valid {
+  color: green;
+  font-weight: bold;
+}
+
+.notvalid {
+  color: red;
+  font-weight: bold;
+}
